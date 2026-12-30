@@ -1,0 +1,10 @@
+SAFARI INSTALLATION - GENERIC OPERATOR CARE APP
+
+This package contains generic equipment categories only, with no facility-specific equipment tags, operating values or company references. It is ready for an approved HTTPS host but is NOT hosted yet.
+
+1. Upload all files in this folder together to an HTTPS static website host. Public hosting exposes the app source to everyone. Obtain permission before publishing.
+2. Open the HTTPS website in Safari on your iPhone.
+3. Tap Share > Add to Home Screen > Open as Web App > Add.
+4. Launch the Home Screen icon once while online. Offline caching is provided where supported.
+
+Records are local to each browser/app installation; export backups regularly. This generic reference is not an approved procedure and cannot replace emergency notification, training, or site requirements.
